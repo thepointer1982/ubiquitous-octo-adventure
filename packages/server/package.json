@@ -138,7 +138,7 @@
     "react-stripe-elements": "^1.2.1",
     "redux": "^4.0.1",
     "roboto-npm-webfont": "^1.0.1",
-    "serialize-javascript": "^1.4.0",
+    "serialize-javascript": "^7.0.5",
     "shortid": "^2.2.8",
     "source-map-support": "^0.5.0",
     "sourcemapped-stacktrace": "^1.1.8",
@@ -147,7 +147,7 @@
     "subscriptions-transport-ws": "^0.9.16",
     "swagger-ui-express": "^4.0.2",
     "universal-cookie-express": "^2.2.0",
-    "uuid": "^3.2.1"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/chai": "^4.1.4",
