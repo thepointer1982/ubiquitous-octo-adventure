@@ -114,7 +114,7 @@
     "lodash": "^4.17.4",
     "minilog": "^3.1.0",
     "mysql2": "^1.5.1",
-    "nodemailer": "^8.0.4",
+    "nodemailer": "^9.0.1",
     "objection": "^2.0.7",
     "passport": "^0.4.0",
     "passport-facebook": "^2.1.1",
@@ -147,7 +147,7 @@
     "subscriptions-transport-ws": "^0.9.16",
     "swagger-ui-express": "^4.0.2",
     "universal-cookie-express": "^2.2.0",
-    "uuid": "^3.2.1"
+    "uuid": "^14.0.1"
   },
   "devDependencies": {
     "@types/chai": "^4.1.4",
@@ -185,6 +185,6 @@
     "request": "^2.83.0",
     "resolve-url-loader": "^2.2.1",
     "rimraf": "^2.6.2",
-    "ws": "^5.1.1"
+    "ws": "^8.21.0"
   }
 }
